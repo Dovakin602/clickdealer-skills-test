@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+}
+#container {
+  display: flex;
+  background-color: #DBE2F9;
+  width: 100%;
+  height: 25rem;
+}
+.card {
+  width: 17rem;
+  height: 19rem;
+  border-color: #2D4578;
+  border-style: solid;
+  border-radius: 1rem;
+}
