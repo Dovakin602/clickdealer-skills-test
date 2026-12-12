@@ -1,11 +1,13 @@
 @primary-colour: #465D91;
 @border-colour: #2D4578;
 @button-colour: #D9E2FF;
+@button-colour-hover: #a4acc9;
 @text-colour: #FFFFFF;
 
 
 body{
     margin: 0;
+    font-family: Verdana, sans-serif;
 }
 #container{
     display: flex;
@@ -63,6 +65,8 @@ body{
     width: 80%;
     height: 100%;
     margin: 0;
+    text-align: center;
+    font-size: 1.5rem;
 }
 
 .card__logo{
@@ -75,12 +79,14 @@ body{
     height: 25%;
     background-color: @primary-colour;
     color: @text-colour;
+    
 }
 
 .card__description{
     margin: 0;
     text-align: center;
     padding: 0.4rem;
+    
 }
 
 .card__footer{
@@ -96,7 +102,30 @@ body{
     height: 100%;
     background-color: @button-colour;
     color: @text-colour;
-    border-radius:  0px 0px 22px 22px;
+    border-radius:  0px 0px 18px 18px;
     border-width: 0;
     cursor: pointer;
+}
+
+.card__button:hover {
+    background-color: @button-colour-hover;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #AFC6FF; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #5d6581; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #404659; 
 }
