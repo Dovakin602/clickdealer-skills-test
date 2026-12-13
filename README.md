@@ -10,20 +10,20 @@ https://www.figma.com/design/klHjHDx4bYfiD9HY4coUjK/ClickDealer---skills-test?no
 ## project information
 this project has been tested in google chrome and microsoft edge 
 
-### ai usage
-ai was used to help me get a better undstaing of some of the technologies or standards that were referenced in the project description.
-however ai was not used in the design or coding of the project 
+### AI usage
+AI was used to help me get a better undstaing of some of the technologies or standards that were referenced in the project description.
+however AI was not used in the design or coding of the project 
 
 ### reply to sarah
 
 Hi Sarah,
 
-i have finished building the promotion, everything you have requested has been made highlighting the three new items for your home page. this protion is compatable with desktop, tablet and 
+i have finished building the promotion, everything you have requested has been made, highlighting the three new items for your home page. this promotion is compatable with desktop, tablet and 
 mobile through the use of a horizontal scroll bar.
 
-if you have any questions about the promotion please ask.
+if you have any questions about the promotion please contact me.
 
-thanks,
+Regards,
 Ryan
 
 
