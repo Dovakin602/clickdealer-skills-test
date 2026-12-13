@@ -9,12 +9,22 @@ function toggleMiddleItem(){
         var text = "hide middle item";
         if(middlediv.hidden){
             text = "show middle item";
-            middlediv.ariaExpanded="false";
+            hidingbutton.ariaExpanded="false";
         }
         else{
-            middlediv.ariaExpanded="true";
+            hidingbutton.ariaExpanded="true";
         }
 
         hidingbutton.textContent = text;
 
 }
+
+
+
+function logMiddleDiv(){
+    const middlediv = document.getElementById("middlediv");
+    console.log(middlediv);
+}
+
+
+logMiddleDiv();

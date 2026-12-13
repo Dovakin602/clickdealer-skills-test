@@ -14,7 +14,7 @@
           <img class="card__image" src="assets/used_cars.webp" alt="Used Cars" fetchpriority="high">
         </figure>
         <div class="card__header">
-          <h1 class="card__title">Used cars</h1>
+          <h1 class="card__title">Used Cars</h1>
           <svg class="card__logo" width="44" height="44" viewBox="0 0 44 44" fill="none">
             <mask id="mask0_3_78" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="44" height="44">
             <rect width="43.0985" height="43.0985" fill="#D9D9D9"/>
@@ -40,7 +40,7 @@
           </button>
         </div>
       </div>  
-      <div class="card" id="middlediv" aria-expanded="true">
+      <div class="card" id="middlediv" >
         <figure class="card__figure">
           <img class="card__image" src="assets/finance.webp" alt="Finance" >
         </figure>
@@ -103,7 +103,7 @@
         </div>
       </div>    
     </div>
-    <button id="hidingbutton" class="button" onclick="toggleMiddleItem()">hide middle item</button>
+    <button id="hidingbutton" class="button" aria-expanded="true" onclick="toggleMiddleItem()">hide middle item</button>
     <script src="/src/js/index.js"></script>
   </body>
 </html>
